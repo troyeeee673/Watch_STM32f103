@@ -1,34 +1,41 @@
 # Prerequisites
+
 *.d
 
 # Object files
+
 *.o
 *.ko
 *.obj
 *.elf
 
 # Linker output
+
 *.ilk
 *.map
 *.exp
 
 # Precompiled Headers
+
 *.gch
 *.pch
 
 # Libraries
+
 *.lib
 *.a
 *.la
 *.lo
 
 # Shared objects (inc. Windows DLLs)
+
 *.dll
 *.so
 *.so.*
 *.dylib
 
 # Executables
+
 *.exe
 *.out
 *.app
@@ -37,12 +44,14 @@
 *.hex
 
 # Debug files
+
 *.dSYM/
 *.su
 *.idb
 *.pdb
 
 # Kernel Module Compile Results
+
 *.mod*
 *.cmd
 .tmp_versions/
@@ -52,9 +61,11 @@ Mkfile.old
 dkms.conf
 
 # debug information files
+
 *.dwo
 
 # 注释行：以下为编译生成的可执行文件、中间文件
+
 *.exe
 *.out
 *.obj
@@ -62,18 +73,78 @@ dkms.conf
 *.class
 
 # 忽略整个目录（例如编译生成的 build 或 bin 文件夹）
+
 /build/
 /bin/
 
 # 忽略 IDE 或编辑器生成的个人配置文件
+
 /.vscode/
 /.idea/
 *.iml
 
 # 忽略系统自动生成的文件
+
 .DS_Store
 Thumbs.db
 
 # 忽略包含敏感信息的本地配置文件（如 .env）
+
 .env
 config.ini
+
+
+# Keil / STM32 build artifacts
+
+/Objects/
+/Listings/
+/RTE/
+
+# Keil-generated intermediate files
+
+*.crf
+*.lst
+*.lnp
+*.sct
+*.dep
+*.axf
+*.bak
+*.log
+*.htm
+
+# Keil 项目文件
+
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+*.uvgui.*
+*.dbgconf
+*.dep
+*.lnt
+*.lst
+*.m51
+*.obj
+*.o
+*.crf
+*.d
+*.axf
+*.sct
+*.lnp
+*.htm
+*.map
+
+# 编译输出
+
+Output/
+Listings/
+Objects/
+DebugConfig/
+*.exe
+*.bin
+*.hex
+
+# 用户配置文件
+
+*.user
+*.usertag
+*.uvguix
